@@ -18,5 +18,5 @@ development background by learning data analysis and visualization.
 Coming soon. I'm uploading my work here step by step.
 
 ## 📫 Contact
-- LinkedIn: https://www.linkedin.com/in/kavidu-lakshan-0b491b3b1?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+- LinkedIn: https://www.linkedin.com/in/kavidu-lakshan-0b491b3b1
 - Email: lakshankavindu885@gmail.com
