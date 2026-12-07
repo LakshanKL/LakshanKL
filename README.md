@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Lakshan 👋
 
-<!--
-**LakshanKL/LakshanKL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Data Science undergraduate with a Higher Diploma in
+Computing & Software Engineering. I'm building on my software
+development background by learning data analysis and visualization.
 
-Here are some ideas to get you started:
+## 💻 What I know
+- **Programming:** Java, C++, PHP, JavaScript
+- **Web:** HTML, CSS, JavaScript, PHP
+- **Databases:** SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 What I'm learning now
+- Python for Data Science
+- Pandas and NumPy (data analysis)
+- Matplotlib (data visualization)
+
+## 🚀 Projects
+Coming soon. I'm uploading my work here step by step.
+
+## 📫 Contact
+- LinkedIn: https://www.linkedin.com/in/kavidu-lakshan-0b491b3b1?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+- Email: lakshankavindu885@gmail.com
