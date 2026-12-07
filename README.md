@@ -19,4 +19,3 @@ Coming soon. I'm uploading my work here step by step.
 
 ## 📫 Contact
 - LinkedIn: https://www.linkedin.com/in/kavidu-lakshan-0b491b3b1
-- Email: lakshankavindu885@gmail.com
