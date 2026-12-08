@@ -15,7 +15,7 @@ development background by learning data analysis and visualization.
 - Matplotlib (data visualization)
 
 ## 🚀 Projects
-Coming soon. I'm uploading my work here step by step.
+- [GlobeTrek](https://github.com/LakshanKL/globetrek-travel-management-system): Travel & tourism management system (PHP, MySQL, JavaScript)
 
 ## 📫 Contact
 - LinkedIn: https://www.linkedin.com/in/kavidu-lakshan-0b491b3b1
