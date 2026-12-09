@@ -18,4 +18,4 @@ development background by learning data analysis and visualization.
 - [GlobeTrek](https://github.com/LakshanKL/globetrek-travel-management-system): Travel & tourism management system (PHP, MySQL, JavaScript)
 
 ## 📫 Contact
-- LinkedIn: https://www.linkedin.com/in/kavidu-lakshan-0b491b3b1
+- LinkedIn: www.linkedin.com/in/lakshan-rathnayaka-0b491b3b1
